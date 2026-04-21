@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.env
+
+# Model files — too large for GitHub (download from Drive)
+models/
+claude/
+
+# Dataset files — too large for GitHub
+Dataset/
+# Colab / Jupyter checkpoints
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# OS
+.DS_Store
+Thumbs.db
